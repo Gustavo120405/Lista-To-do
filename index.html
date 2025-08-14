@@ -1,0 +1,31 @@
+
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>To-Do</title>
+  </head>
+<body>
+    <h1>Lista To-Do (TypeScript)</h1>
+
+    <form id="form-nova" style="display:flex; gap:8px; margin:16px 0">
+      <input id="input-titulo" type="text" placeholder="O que precisa fazer?"
+             style="flex:1; padding:8px" />
+      <button type="submit">Adicionar</button>
+    </form>
+
+    <div id="filtros" style="display:flex; gap:8px; margin-bottom:12px">
+      <button data-filtro="todas">Todas</button>
+      <button data-filtro="pendentes">Pendentes</button>
+      <button data-filtro="concluidas">Concluídas</button>
+      <span id="contador" style="margin-left:auto; opacity:.7"></span>
+    </div>
+
+    <ul id="lista" style="list-style:none; padding:0; display:grid; gap:8px"></ul>
+  </main>
+
+  <script type="module" src="./dist/index.js"></script>
+</body>
+
+
+</html>
